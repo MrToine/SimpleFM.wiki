@@ -13,4 +13,5 @@ par exemple, un site communautaire est constitué de modules suivants:
 * forum
 * livre d'or
 * etc...
+
 de ce fait, lorsque vous télécharger le Framework, aucun module n'est disponible directement. 
